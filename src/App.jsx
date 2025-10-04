@@ -1,15 +1,16 @@
-import { Header } from "./screens/Header";
-import { Hero } from "./screens/Hero";
-import { Product } from "./screens/Product";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { Home, LoginSignup } from "./pages";
 import "./App.css";
 
 function App() {
   return (
-    <>
-      <Header />
-      <Hero />
-      <Product />
-    </>
+    <Router>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/login" element={<LoginSignup />} />
+        <Route path="/register" element={<LoginSignup />} />
+      </Routes>
+    </Router>
   );
 }
 

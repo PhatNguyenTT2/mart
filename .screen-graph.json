@@ -1,4 +1,21 @@
 {
-  "nodes": [],
+  "nodes": [
+    {
+      "id": "src/pages/Home.jsx",
+      "label": "Home",
+      "routes": [
+        "/"
+      ],
+      "isRoot": true
+    },
+    {
+      "id": "src/pages/LoginSignup.jsx",
+      "label": "LoginSignup",
+      "routes": [
+        "/login",
+        "/register"
+      ]
+    }
+  ],
   "edges": []
 }
